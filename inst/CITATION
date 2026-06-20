@@ -1,0 +1,22 @@
+citHeader("To cite the qfmix package in publications, use:")
+
+bibentry(
+  bibtype  = "Manual",
+  title    = "{qfmix}: Sieve Quantile-Function Mixtures and Distributional Synthetic Controls",
+  author   = person("Kailas", "Venkitasubramanian"),
+  year     = "2026",
+  note     = "R package version 0.1.0",
+  url      = "https://github.com/kvenkita/qfmix",
+  textVersion = paste(
+    "Kailas Venkitasubramanian (2026).",
+    "qfmix: Sieve Quantile-Function Mixtures and Distributional Synthetic Controls.",
+    "R package version 0.1.0.",
+    "https://github.com/kvenkita/qfmix"
+  )
+)
+
+citFooter(
+  "The sieve GMLM estimator and numerical-bootstrap inference are due to ",
+  "Alvarez & Orestes (2024); the distributional synthetic-control framework is ",
+  "Gunsilius (2023); L-moments follow Hosking (1990)."
+)

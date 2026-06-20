@@ -1,0 +1,11 @@
+^docs$
+^.*-reference-manual\.pdf$
+^_pkgdown\.yml$
+^\.git$
+^reviews$
+^cran-comments\.md$
+^CRAN-SUBMISSION$
+^\.github$
+^\.gitignore$
+^.*\.Rproj$
+^\.Rproj\.user$

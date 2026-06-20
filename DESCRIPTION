@@ -1,0 +1,40 @@
+Package: qfmix
+Type: Package
+Title: Sieve Quantile-Function Mixtures and Distributional Synthetic Controls
+Version: 0.1.2
+Authors@R: person("Kailas", "Venkitasubramanian", email = "kailasv@gmail.com",
+           role = c("aut", "cre", "cph"))
+Description: Nonparametric mixtures of quantile functions estimated by a sieve
+    generalized method of L-moments, following Alvarez and Orestes (2024). A
+    target quantile function is approximated by a weighted combination of quantile
+    basis functions (polynomial, shifted-Legendre, Pareto, generalized-extreme-
+    value, or empirical control quantiles); the weights are found by matching
+    sample L-moments to mixture L-moments, which reduces to a convex quadratic
+    program over unconstrained, non-negative, simplex, or ridge weight sets.
+    Inference uses the numerical bootstrap (a simulation from the
+    strong-approximation limit of the quantile process); the unconstrained case is
+    the exact closed form. A distributional synthetic-control wrapper provides
+    counterfactual quantile functions with pointwise variance-component confidence
+    bands. This v0.1 ships the estimator and the pointwise bands; the
+    bias-corrected and Euclidean-ball anti-concentration bands are planned.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports:
+    quadprog,
+    stats,
+    graphics,
+    grDevices,
+    utils
+Suggests:
+    ggplot2,
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+RoxygenNote: 7.3.3
+Roxygen: list(markdown = TRUE)
+Config/testthat/edition: 3
+Config/Needs/website: pkgdown
+VignetteBuilder: knitr
+URL: https://github.com/kvenkita/qfmix
+BugReports: https://github.com/kvenkita/qfmix/issues

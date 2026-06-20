@@ -1,0 +1,52 @@
+url: https://kvenkita.github.io/qfmix/
+
+template:
+  bootstrap: 5
+  bslib:
+    primary: "#1b6ca8"
+
+home:
+  title: Sieve Quantile-Function Mixtures and Distributional Synthetic Controls
+  description: >
+    Mix quantile functions by a sieve generalized method of L-moments, with
+    numerical-bootstrap inference, and run distributional synthetic controls
+    with confidence bands.
+
+navbar:
+  structure:
+    left:  [intro, primer, reference, news]
+    right: [manual, search, github]
+  components:
+    primer:
+      text: Primer
+      href: articles/qfmix-primer.html
+    manual:
+      text: Reference manual
+      href: qfmix-reference-manual.pdf
+
+reference:
+- title: Estimator
+  contents:
+  - qfmix
+  - qfmix_control
+  - qfmix_basis
+  - shifted_legendre
+- title: Inference
+  contents:
+  - qfmix_boot
+- title: Distributional synthetic controls
+  contents:
+  - dsc
+- title: Methods
+  contents:
+  - summary.qfmix
+  - predict.qfmix
+  - density.qfmix
+  - plot.qfmix
+  - plot.qfmix_dsc
+- title: Simulation
+  contents:
+  - sim_qmix
+- title: Package
+  contents:
+  - qfmix-package
